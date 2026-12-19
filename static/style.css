@@ -86,7 +86,7 @@
 
 body {
   margin: 0 auto;
-  max-width: 52rem;
+  max-width: 58rem;
   padding: 3rem 1.5rem 3rem;
   background: var(--bg);
   color: var(--fg);
@@ -139,7 +139,7 @@ h4 { font-size: 1.05rem; }
   grid-column: 1;
   justify-self: start;
   font-family: var(--display);
-  font-size: 2.1rem;
+  font-size: 1.6rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   line-height: 1.1;
@@ -176,7 +176,7 @@ h4 { font-size: 1.05rem; }
 @media (max-width: 40rem) {
   body { padding-top: 2rem; }
   .site-header { grid-template-columns: 1fr; }
-  .site-title { font-size: 1.75rem; }
+  .site-title { font-size: 1.4rem; }
   .site-header nav { grid-column: 1; grid-row: auto; justify-content: flex-start; margin-top: 0.75rem; }
 }
 
@@ -288,3 +288,49 @@ body.diary .meta { margin: -0.25rem 0 1.75rem; }
   body.diary main { padding: 1.5rem 1.25rem; }
   body.diary .post-list li { flex-direction: column; gap: 0; }
 }
+
+
+/* ---------- Headings: Jost, a geometric sans-serif in the spirit of Futura ----------
+   Used for your name, the menu, titles, headings and diary dates.
+   The gold first letter of each page stays in Cinzel. */
+@font-face {
+  font-family: "Jost";
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/jost-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Jost";
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/jost-latin-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Jost";
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/jost-latin-600-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Jost";
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/jost-latin-ext-600-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root { --display: "Jost", system-ui, sans-serif; --caps: "Jost", system-ui, sans-serif; }
+h1, .site-title { letter-spacing: -0.015em; }
+h1 { font-size: 1.75rem; }
+h2, h3, h4 { font-family: var(--display); font-weight: 600; letter-spacing: -0.01em; }
+h2 { font-size: 1.3rem; }
+h3 { font-size: 1.1rem; }
+.site-header nav { font-weight: 500; font-size: 0.95rem; letter-spacing: 0; }
+.meta, .post-list time { letter-spacing: 0; }
+body.diary h2 { letter-spacing: 0; }
+/* the gold first letter stays in Cinzel */
+article > p:first-of-type::first-letter,
+.home main > p:first-of-type::first-letter { font-family: "Cinzel", "Source Serif 4", serif; }
