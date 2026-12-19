@@ -182,7 +182,8 @@ h4 { font-size: 1.05rem; }
 
 /* Gold initial: the first letter of a page's first paragraph, in inscription capitals,
    sitting on the first line rather than dropping below it. */
-article > p:first-of-type::first-letter,
+article > h1 + p:not(.meta)::first-letter,
+article > h1 + .meta + p::first-letter,
 .home main > p:first-of-type::first-letter {
   font-family: var(--display);
   font-size: 2.1em;
@@ -229,7 +230,9 @@ img { max-width: 100%; height: auto; }
 .site-footer a { color: inherit; }
 
 /* Hidden link to the diaries: looks like plain text. */
-.site-footer a.secret { text-decoration: none; cursor: text; }
+.site-footer a.secret { text-decoration: none; transition: color 0.3s; }
+/* ...but it glows gold when the mouse passes over it, so it can be discovered. */
+.site-footer a.secret:hover { color: var(--link-soft); text-shadow: 0 0 6px var(--link-soft); }
 
 /* ---------- 404: a wave relaxing to equilibrium ---------- */
 .relax { display: block; width: 100%; max-width: 30rem; height: auto; margin: 1rem 0 2rem; overflow: visible; }
@@ -332,5 +335,6 @@ h3 { font-size: 1.1rem; }
 .meta, .post-list time { letter-spacing: 0; }
 body.diary h2 { letter-spacing: 0; }
 /* the gold first letter stays in Cinzel */
-article > p:first-of-type::first-letter,
+article > h1 + p:not(.meta)::first-letter,
+article > h1 + .meta + p::first-letter,
 .home main > p:first-of-type::first-letter { font-family: "Cinzel", "Source Serif 4", serif; }

@@ -4,10 +4,9 @@
 {% block content %}
 <svg class="relax" viewBox="0 0 600 120" aria-hidden="true"><path d="M0 60 H600"/></svg>
 <h1>This page has dissipated.</h1>
-<p>Whatever used to live at this address has relaxed to equilibrium with the rest of the internet. Entropy only goes one way, so it won't be coming back.</p>
+<p>Whatever used to live at this address has relaxed to equilibrium with the rest of the internet.</p>
 <p><a href="{{ get_url(path='/') }}">Return to the home page →</a></p>
 <script>
-// A damped standing wave that settles into a flat line, like a dissipative system reaching equilibrium.
 (function () {
   var path = document.querySelector('.relax path');
   if (!path || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
