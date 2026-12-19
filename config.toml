@@ -1,40 +1,26 @@
 base_url = "https://vojtech-votruba.github.io"
+title = "Vojtěch Votruba"
+author = "Vojtěch Votruba"
+default_language = "en"
 
 compile_sass = false
-
-default_language = "en"
-author = "Vojtěch Votruba"
-title = "Vojtěch Votruba"
-theme = "linkita"
 generate_feeds = true
 feed_filenames = ["atom.xml"]
 
+[markdown]
+highlight_code = true
+smart_punctuation = true
+
 [extra]
-math = true
-use_cdn = true
-title_separator = " | "
-header_menu_name = "menu_name"
-menu_i18n = false
-disable_default_favicon = false
-favicon = "favicon.ico"
-
-[extra.style]
-bg_color = "#f4f4f5"
-bg_dark_color = "#18181b"
-
-header_blur = false
-header_color = "#e4e4e7"
-header_dark_color = "#27272a"
-
-[extra.menus]
-menu_name = [
-  { url = "$BASE_URL/projects", name="Projects"},
-  { url = "$BASE_URL/proposals", name="Project proposals"},
-  { url = "$BASE_URL/teaching", name="Teaching"},
-  { url = "$BASE_URL/diaries", name="Diaries"},
-  { url = "$BASE_URL/remember", name="Things to remember"},
-]
-
-[extra.footer]
+# Set to true to load KaTeX for $...$ and $$...$$ math on every page.
+math = false
 since = 2021
-copyright = "&copy; $YEAR Vojtěch Votruba"
+# Short line under your name in the header. Leave empty to hide it.
+tagline = ""
+
+# Navigation in the header. Paths are relative to the site root.
+menu = [
+  { path = "projects", name = "Projects" },
+  { path = "teaching", name = "Teaching" },
+  { path = "remember", name = "Things to remember" },
+]

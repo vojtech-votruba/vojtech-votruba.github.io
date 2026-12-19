@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% import "macros.html" as macros %}
+
+{% block title %}{{ section.title }} | {{ config.title }}{% endblock %}
+
+{% block body_class %}{% if section.path == "/diaries/" %} class="diary"{% endif %}{% endblock %}
+{# Diaries stay public and in the Atom feed, but search engines are asked not to index them. #}
+{% block robots %}{% if section.path == "/diaries/" %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
+{% block lang %}{% if section.path == "/diaries/" %}cs{% else %}{{ lang }}{% endif %}{% endblock %}
+
+{% block content %}
+<h1>{{ section.title }}</h1>
+{% if section.path == "/diaries/" %}<p class="epigraph" lang="en">Speak, friend, and enter.</p>{% endif %}
+{% if section.description %}<p class="lead">{{ section.description }}</p>{% endif %}
+{{ section.content | safe }}
+
+{% for year, posts in section.pages | group_by(attribute="year") %}
+<h2>Anno {{ macros::roman(n=year | int) }}</h2>
+{{ macros::post_list(pages=posts) }}
+{% endfor %}
+{% endblock %}

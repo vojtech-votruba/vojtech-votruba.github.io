@@ -1,0 +1,43 @@
+{% import "macros.html" as macros %}<!DOCTYPE html>
+<html lang="{% block lang %}{{ lang }}{% endblock %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ config.title }}{% endblock %}</title>
+  {% block description %}{% endblock %}
+  {% block robots %}{% endblock %}
+  <link rel="icon" href="{{ get_url(path='favicon.ico') }}">
+  <link rel="stylesheet" href="{{ get_url(path='style.css', cachebust=true) }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="{{ get_url(path='atom.xml', trailing_slash=false) }}">
+  {% if config.extra.math %}
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '$', right: '$', display: false},
+      {left: '\\[', right: '\\]', display: true},
+      {left: '\\(', right: '\\)', display: false}]});"></script>
+  {% endif %}
+</head>
+<body{% block body_class %}{% endblock %}>
+  <header class="site-header">
+    <a class="site-title" href="{{ get_url(path='/') }}">{{ config.title }}</a>
+    {% if config.extra.tagline %}<p class="tagline">{{ config.extra.tagline }}</p>{% endif %}
+    <nav>
+      {% for item in config.extra.menu %}
+      {% set url = get_url(path=item.path) %}
+      <a href="{{ url }}"{% if current_url is defined and current_url is starting_with(url) %} aria-current="page"{% endif %}>{{ item.name }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    {# The © is a hidden link to the diaries. Years are written in Roman numerals. #}
+    <a class="secret" href="{{ get_url(path='diaries/') }}">&copy;</a> Anno Domini {{ macros::roman(n=config.extra.since) }}–{{ macros::roman(n=now() | date(format="%Y") | int) }} · {{ config.author }}
+    · Powered by <a href="https://www.getzola.org">Zola</a>
+  </footer>
+</body>
+</html>

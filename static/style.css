@@ -1,0 +1,290 @@
+/* Source Serif 4, self-hosted (SIL Open Font License). latin-ext covers Czech letters. */
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/source-serif-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/source-serif-latin-400-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/source-serif-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/source-serif-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/source-serif-latin-ext-400-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/source-serif-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Cinzel, self-hosted (SIL Open Font License): Roman inscriptional capitals for the name, menu and titles. */
+@font-face {
+  font-family: "Cinzel";
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/cinzel-latin-600-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Cinzel";
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/cinzel-latin-ext-600-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  /* Vellum and ink, with heraldic blue and gold. Light only. */
+  --bg: #fdfbf6;        /* vellum, nearly white */
+  --fg: #22201c;        /* ink */
+  --rubric: #1f3f7a;    /* heraldic blue: name, titles, current menu item */
+  --initial: #9a7410;   /* gold: the first letter of each page */
+  --muted: #6b6358;     /* dates, menu, footer */
+  --line: #ece4d6;      /* light rules and borders */
+  --link: #7a5a00;      /* antique gold */
+  --link-soft: #d6b13f; /* gold: link underlines, quote bars */
+  --highlight: #f6e8c6; /* text selection */
+  --display: "Cinzel", "Source Serif 4", serif;
+  --caps: "Cinzel", "Source Serif 4", serif;
+  color-scheme: light;
+}
+
+::selection { background: var(--highlight); }
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 52rem;
+  padding: 3rem 1.5rem 3rem;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1.0625rem/1.6 "Source Serif 4", Georgia, serif;
+}
+
+/* Justified text; hyphenation keeps the gaps between words even. */
+main p, main li {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+a { color: var(--link); text-decoration-color: var(--link-soft); text-underline-offset: 0.15em; }
+a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+
+h1, h2, h3, h4 { line-height: 1.25; margin: 2rem 0 0.75rem; }
+h1 {
+  margin-top: 0;
+  font-family: var(--display);
+  font-size: 1.9rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--rubric);
+}
+h2 { font-size: 1.4rem; color: var(--rubric); }
+h3 { font-size: 1.15rem; }
+h4 { font-size: 1.05rem; }
+
+/* ---------- Masthead: name on the left, menu on the right, a thick-and-thin rule below ---------- */
+.site-header {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  column-gap: 2rem;
+  margin-bottom: 3rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid var(--fg);
+}
+.site-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -7px;
+  border-bottom: 1px solid var(--fg);
+}
+.site-title {
+  grid-column: 1;
+  justify-self: start;
+  font-family: var(--display);
+  font-size: 2.1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  color: var(--rubric);
+  text-decoration: none;
+}
+.tagline {
+  grid-column: 1;
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+  font-style: italic;
+}
+.site-header nav {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: end;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.25rem 1.5rem;
+  font-family: var(--caps);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+}
+.site-header nav a {
+  padding-bottom: 0.1rem;
+  border-bottom: 1px solid transparent;
+  color: var(--fg);
+  text-decoration: none;
+}
+.site-header nav a:hover { color: var(--rubric); }
+.site-header nav a[aria-current] { color: var(--rubric); border-bottom-color: var(--rubric); }
+
+@media (max-width: 40rem) {
+  body { padding-top: 2rem; }
+  .site-header { grid-template-columns: 1fr; }
+  .site-title { font-size: 1.75rem; }
+  .site-header nav { grid-column: 1; grid-row: auto; justify-content: flex-start; margin-top: 0.75rem; }
+}
+
+/* Gold initial: the first letter of a page's first paragraph, in inscription capitals,
+   sitting on the first line rather than dropping below it. */
+article > p:first-of-type::first-letter,
+.home main > p:first-of-type::first-letter {
+  font-family: var(--display);
+  font-size: 2.1em;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--initial);
+}
+
+hr { border: none; border-top: 1px solid var(--line); margin: 2.5rem 0; }
+
+main li + li { margin-top: 0.35rem; }
+main .post-list li + li { margin-top: 0; }
+main h2 { padding-top: 0.5rem; }
+
+.lead, .meta { color: var(--muted); }
+.meta { margin-top: -0.25rem; font-family: var(--caps); font-size: 0.85rem; letter-spacing: 0.04em; }
+
+.post-list { list-style: none; padding: 0; }
+.post-list li { display: flex; gap: 1rem; padding: 0.2rem 0; }
+.post-list time { color: var(--muted); font-family: var(--caps); font-size: 0.85em; letter-spacing: 0.04em; flex: none; }
+
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid var(--link-soft); color: var(--muted); }
+code { font-size: 0.9em; }
+pre { background: #f5efe3; padding: 1rem; overflow-x: auto; border-radius: 6px; }
+img { max-width: 100%; height: auto; }
+
+.site-footer {
+  margin-top: 4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.site-footer a { color: inherit; }
+
+/* Hidden link to the diaries: looks like plain text. */
+.site-footer a.secret { text-decoration: none; cursor: text; }
+
+/* ---------- 404: a wave relaxing to equilibrium ---------- */
+.relax { display: block; width: 100%; max-width: 30rem; height: auto; margin: 1rem 0 2rem; overflow: visible; }
+.relax path { fill: none; stroke: var(--link-soft); stroke-width: 2.5; stroke-linecap: round; }
+
+/* ---------- Diaries: an old tome, read by candlelight ---------- */
+body.diary {
+  --bg: #24201b;        /* dark, softened leather */
+  --fg: #e2d8c4;        /* parchment */
+  --rubric: #cdb27a;    /* in the tome, name and titles are muted gold */
+  --initial: #cdb27a;
+  --muted: #a39680;
+  --line: #3a332a;
+  --link: #d4b571;      /* gold leaf */
+  --link-soft: #7d6a45;
+  --highlight: #4a3f2c;
+  --tome: #a8925f;      /* tarnished gold: frame, rules, dates */
+  background: transparent;
+  color-scheme: dark;
+}
+/* plain dark leather, only slightly darker towards the edges of the window */
+html:has(body.diary) {
+  background-color: #24201b;
+  background-image: radial-gradient(ellipse at center, transparent 60%, rgba(0, 0, 0, 0.18) 100%);
+  background-attachment: fixed;
+}
+
+/* a single thin frame around the text, like the border of a page */
+body.diary main {
+  padding: 2.5rem 2.75rem;
+  border: 1px solid var(--line);
+  background: rgba(255, 245, 225, 0.025);
+}
+body.diary .site-header { border-bottom-color: var(--line); }
+body.diary .site-header::after { border-bottom-color: var(--line); }
+body.diary h1 { color: var(--fg); }
+body.diary h2 { font-family: var(--caps); font-size: 1.15rem; letter-spacing: 0.06em; color: var(--fg); }
+
+/* the inscription on the diary index, like the words above the Doors of Durin */
+body.diary .epigraph {
+  margin: -0.25rem 0 1.5rem;
+  font-family: var(--caps);
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  color: var(--tome);
+}
+
+/* dates in Roman numerals, in small capitals */
+body.diary .post-list time,
+body.diary .meta time { color: var(--tome); }
+body.diary .post-list li { align-items: baseline; }
+body.diary .post-list time { min-width: 9.5rem; }
+body.diary .meta { margin: -0.25rem 0 1.75rem; }
+
+@media (max-width: 30rem) {
+  body.diary main { padding: 1.5rem 1.25rem; }
+  body.diary .post-list li { flex-direction: column; gap: 0; }
+}

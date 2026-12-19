@@ -1,0 +1,13 @@
+{% macro post_list(pages) %}
+<ul class="post-list">
+  {% for p in pages %}
+  <li><time datetime="{{ p.date }}">{{ self::roman_date(d=p.date) }}</time> <a href="{{ p.permalink }}">{{ p.title }}</a></li>
+  {% endfor %}
+</ul>
+{% endmacro %}
+
+{# Writes a number in Roman numerals, e.g. 2026 -> MMXXVI. #}
+{% macro roman(n) %}{% set_global out = "" %}{% set_global rest = n %}{% for p in ["1000:M", "900:CM", "500:D", "400:CD", "100:C", "90:XC", "50:L", "40:XL", "10:X", "9:IX", "5:V", "4:IV", "1:I"] %}{% set parts = p | split(pat=":") %}{% set v = parts.0 | int %}{% for i in range(end=3) %}{% if rest >= v %}{% set_global out = out ~ parts.1 %}{% set_global rest = rest - v %}{% endif %}{% endfor %}{% endfor %}{{ out }}{% endmacro %}
+
+{# Writes a date in Roman numerals, e.g. 2026-06-19 -> XIX · VI · MMXXVI. #}
+{% macro roman_date(d) %}{{ self::roman(n=d | date(format="%d") | int) }} · {{ self::roman(n=d | date(format="%m") | int) }} · {{ self::roman(n=d | date(format="%Y") | int) }}{% endmacro %}

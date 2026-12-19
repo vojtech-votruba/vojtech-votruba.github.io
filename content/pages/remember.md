@@ -12,4 +12,4 @@ Here, I collect quotes that somehow resonate with me, advice to remember and eve
     - Pick up what you need as you go along.
     - Spend time on what is messy, not on well-explored things.
     - It is okay to waste time on unfruitful research.
-    - Study history of science.
+    - Study the history of science.
