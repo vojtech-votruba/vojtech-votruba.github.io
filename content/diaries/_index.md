@@ -1,6 +1,6 @@
 +++
 title = "Diaries"
-description = "Something between a diary and a blog. Possibly might also function as a book diary or a run diary."
+description = "Something between a diary and a blog. Might also function as a book diary or a sports diary."
 sort_by = "date"
 +++
 
