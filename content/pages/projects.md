@@ -15,6 +15,7 @@ Most of the things here are frankly embarrassing, old, outdated, not original, c
 - **Department of Atmospheric Physics internship, 2023:** [Final report](/sfg_atmosfera.pdf)
 
 ## Other Projects
+- **GDS Prague Game Jam, 2026:** [Game link](https://watous.itch.io/dronesai)
 - **Blogposts in Czech:** [Stříbro](https://stribro.github.io)
 - **GDS Prague Game Jam, 2025:** [Game link](https://itch.io/jam/gds-prague-game-jam-2025/rate/4080556)
 - **High school interactive tour during the pandemic, 2021**: [Tour link](https://gimli.ms.mff.cuni.cz/~skywalker/dodo/)
